@@ -1,0 +1,1 @@
+![analizando datos censales con pandas](https://repository-images.githubusercontent.com/185211083/53d99e00-70ab-11e9-8a16-39bf8d555a10)
